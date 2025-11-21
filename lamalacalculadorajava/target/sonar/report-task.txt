@@ -1,0 +1,6 @@
+projectKey=calculadora-mala-java
+serverUrl=http://localhost:9000
+serverVersion=25.11.0.114957
+dashboardUrl=http://localhost:9000/dashboard?id=calculadora-mala-java
+ceTaskId=a403f92f-9817-4cb8-9ff6-aefa97e4d9a8
+ceTaskUrl=http://localhost:9000/api/ce/task?id=a403f92f-9817-4cb8-9ff6-aefa97e4d9a8
